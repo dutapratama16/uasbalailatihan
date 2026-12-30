@@ -1,0 +1,10 @@
+Options -Indexes
+
+<FilesMatch "(?i)(^config.*\.php$|\.(sql|md)$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(classes|controllers|views|\.git)(/|$) - [F,NC,L]
+</IfModule>
