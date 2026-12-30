@@ -3,7 +3,7 @@
     <?php if (Session::login()): ?>
       <li><a href="index.php?page=dashboard">Dashboard</a></li>
       <li><a href="index.php">Jadwal pelatihan</a></li>
-      <li><a href="buat_admin.php">Admin</a></li>
+       <li><a class="nav-admin" href="index.php?page=admin">Admin</a></li>
     <?php else: ?>
       <li><a href="index.php">Jadwal pelatihan</a></li>
       <li><a href="index.php?page=login">Login</a></li>

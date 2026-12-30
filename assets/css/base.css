@@ -273,6 +273,19 @@ button.button {
   border-color: var(--biru);
 }
 
+.form-field select {
+  min-height: 44px;
+  border: 2px solid var(--abu);
+  border-radius: var(--radius-input);
+  padding: 8px 12px;
+  background: #fff;
+  font: inherit;
+}
+
+.form-field select:focus {
+  border-color: var(--biru);
+}
+
 /* Footer */
 .site-footer {
   background: var(--tinta);

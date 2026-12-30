@@ -10,6 +10,9 @@
   <?php if (($pageTitle ?? '') === 'Dashboard'): ?>
     <link rel="stylesheet" href="assets/css/dashboard.css">
   <?php endif; ?>
+  <?php if (in_array(($pageTitle ?? ''), ['Admin pelatihan', 'Tambah pelatihan', 'Ubah pelatihan'], true)): ?>
+    <link rel="stylesheet" href="assets/css/admin.css">
+  <?php endif; ?>
 </head>
 <body>
 <header class="site-header">
