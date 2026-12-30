@@ -19,4 +19,12 @@ class UserRepository
             'password_hash' => password_hash($password, PASSWORD_DEFAULT),
         ]);
     }
+
+    public function cariUsername(string $username): ?array
+    {
+        $statement = $this->db->prepare('SELECT id, username, password_hash FROM users WHERE username = :username LIMIT 1');
+        $statement->execute(['username' => $username]);
+        $user = $statement->fetch();
+        return $user ?: null;
+    }
 }

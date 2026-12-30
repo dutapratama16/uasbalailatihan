@@ -26,4 +26,17 @@ class Session
         self::start();
         unset($_SESSION[$key]);
     }
+
+    public static function login(): bool
+    {
+        return self::get('user_id') !== null;
+    }
+
+    public static function requireLogin(): void
+    {
+        if (!self::login()) {
+            header('Location: index.php?page=login');
+            exit;
+        }
+    }
 }

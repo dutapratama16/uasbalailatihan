@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= htmlspecialchars($pageTitle ?? 'BLK Mandiri', ENT_QUOTES, 'UTF-8') ?> | BLK Mandiri</title>
     <link rel="stylesheet" href="assets/css/base.css">
+    <?php if (($pageTitle ?? '') === 'Dashboard'): ?><link rel="stylesheet" href="assets/css/dashboard.css"><?php endif; ?>
 </head>
 <body>
 <header class="site-header">

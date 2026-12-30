@@ -21,6 +21,8 @@ body { margin: 0; color: var(--tinta); background: var(--latar); font: 16px/1.5 
 .nav-list a { color: #fff; font-weight: 700; text-decoration: none; }
 .nav-list a:hover, .nav-list a:focus { color: var(--kuning); }
 .nav-admin { border: 1px solid #fff; border-radius: var(--radius-input); padding: 8px 12px; }
+.nav-button { min-height: 32px; padding: 4px 10px; border: 1px solid #fff; border-radius: var(--radius-input); background: transparent; color: #fff; cursor: pointer; font: inherit; font-weight: 700; }
+.nav-button:hover { color: var(--kuning); border-color: var(--kuning); }
 main { padding: 32px 0 48px; min-height: 560px; }
 .hero { background: var(--biru); color: #fff; border-radius: var(--radius-kartu); padding: 40px; margin-bottom: 32px; }
 .hero h1 { max-width: 650px; margin: 0 0 16px; font-size: 30px; line-height: 1.2; }
