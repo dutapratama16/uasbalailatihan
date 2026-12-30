@@ -1,6 +1,6 @@
 Options -Indexes
 
-<FilesMatch "(?i)(^config.*\.php$|\.(sql|md)$)">
+<FilesMatch "(?i)(^config.*\.php$|^\.env(?:\.example)?$|\.(sql|md)$)">
     Require all denied
 </FilesMatch>
 
