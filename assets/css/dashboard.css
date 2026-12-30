@@ -1,6 +1,32 @@
-.dashboard-heading { margin-bottom: 24px; }
-.table-scroll { overflow-x: auto; background: var(--kartu); border-radius: var(--radius-kartu); }
-table { width: 100%; min-width: 720px; border-collapse: collapse; }
-th, td { padding: 12px 16px; border-bottom: 1px solid #d4dadd; text-align: left; }
-th { background: var(--biru); color: #fff; }
-tr:last-child td { border-bottom: 0; }
+/* Dashboard */
+.dashboard-heading {
+  margin-bottom: 24px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  background: var(--kartu);
+  border-radius: var(--radius-kartu);
+}
+
+table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #d4dadd;
+  text-align: left;
+}
+
+th {
+  background: var(--biru);
+  color: #fff;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}

@@ -16,11 +16,11 @@ $page = $_GET['page'] ?? 'jadwal';
 $configPath = __DIR__ . '/config.php';
 
 if ($page === 'login') {
-    (new AuthController($configPath))->login();
+  (new AuthController($configPath))->login();
 } elseif ($page === 'logout') {
-    (new AuthController($configPath))->logout();
+  (new AuthController($configPath))->logout();
 } elseif ($page === 'dashboard') {
-    (new DashboardController($configPath))->index();
+  (new DashboardController($configPath))->index();
 } else {
-    (new JadwalController())->index();
+  (new JadwalController())->index();
 }

@@ -2,9 +2,9 @@
 
 class JadwalController
 {
-    public function index(): void
-    {
-        $pageTitle = 'Jadwal pelatihan';
-        require __DIR__ . '/../views/jadwal.php';
-    }
+  public function index(): void
+  {
+    $pageTitle = 'Jadwal pelatihan';
+    require __DIR__ . '/../views/jadwal.php';
+  }
 }
