@@ -9,6 +9,7 @@ require_once __DIR__ . '/classes/UserRepository.php';
 require_once __DIR__ . '/classes/Pelatihan.php';
 require_once __DIR__ . '/classes/PelatihanRepository.php';
 require_once __DIR__ . '/classes/DashboardRepository.php';
+require_once __DIR__ . '/classes/JadwalRepository.php';
 require_once __DIR__ . '/controllers/AuthController.php';
 require_once __DIR__ . '/controllers/DashboardController.php';
 require_once __DIR__ . '/controllers/JadwalController.php';
@@ -27,5 +28,5 @@ if ($page === 'login') {
 } elseif ($page === 'admin') {
   (new AdminController($configPath))->index();
 } else {
-  (new JadwalController())->index();
+  (new JadwalController($configPath))->index();
 }
