@@ -22,5 +22,5 @@ if ($page === 'login') {
 } elseif ($page === 'dashboard') {
   (new DashboardController($configPath))->index();
 } else {
-  (new JadwalController())->index();
+  (new JadwalController($configPath))->index();
 }

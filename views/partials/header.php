@@ -10,6 +10,9 @@
   <?php if (($pageTitle ?? '') === 'Dashboard'): ?>
     <link rel="stylesheet" href="assets/css/dashboard.css">
   <?php endif; ?>
+  <?php if (($pageTitle ?? '') === 'Jadwal pelatihan'): ?>
+    <link rel="stylesheet" href="assets/css/jadwal.css">
+  <?php endif; ?>
 </head>
 <body>
 <header class="site-header">
